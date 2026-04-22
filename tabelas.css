@@ -1,0 +1,22 @@
+table{
+    font-family: sans-serif;
+    border: solid;
+    border-collapse: collapse;
+    width: 80%;
+    background-color: beige;
+    text-align: center;
+    margin: auto;
+    
+}
+
+thead{
+    background-color: rgb(190, 190, 155);
+}
+
+tr,th,td{
+    border: solid;
+    padding: 20px;
+    
+
+}
+
